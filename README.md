@@ -41,18 +41,18 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 
 ## Bots
 
-* [OpenClaw](https://github.com/openclaw/openclaw) ⭐ 395,505 | 🐛 9,568 | 🌐 TypeScript | 📅 2026-12-01 – Self-hosted AI assistant that connects Claude to Telegram (and 7 other channels) from a single deployment. Supports hooks, plugins, and tools. Telegram setup: <https://clawdbot.blog/channels/telegram/>
-* [TikTok Live Recorder | TikRec](https://t.me/tikrec_live_bot) – [Open Source](https://github.com/Michele0303/tiktok-live-recorder) ⭐ 944 | 🐛 147 | 🌐 Python | 📅 2026-11-17 bot that records TikTok live streams and delivers the MP4 to your Telegram chat. Free, with a public archive at [tikrec.com](https://tikrec.com).
-* [@voicybot](https://t.me/voicybot) – [Open Source](https://github.com/backmeupplz/voicy) ⭐ 917 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01 bot that turns voice messages and audio files into text, in private chats and in groups.
-* [Aeon](https://github.com/aeonfun/aeon) ⭐ 801 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 – [Open Source](https://github.com/aeonfun/aeon) ⭐ 801 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 autonomous AI agent framework, self-hosted under MIT, that reports to Telegram with interactive inline buttons and inbound command routing via webhook and long-polling.
+* [OpenClaw](https://github.com/openclaw/openclaw) ⭐ 395,580 | 🐛 9,638 | 🌐 TypeScript | 📅 2026-12-02 – Self-hosted AI assistant that connects Claude to Telegram (and 7 other channels) from a single deployment. Supports hooks, plugins, and tools. Telegram setup: <https://clawdbot.blog/channels/telegram/>
+* [TikTok Live Recorder | TikRec](https://t.me/tikrec_live_bot) – [Open Source](https://github.com/Michele0303/tiktok-live-recorder) ⭐ 945 | 🐛 147 | 🌐 Python | 📅 2026-11-17 bot that records TikTok live streams and delivers the MP4 to your Telegram chat. Free, with a public archive at [tikrec.com](https://tikrec.com).
+* [@voicybot](https://t.me/voicybot) – [Open Source](https://github.com/backmeupplz/voicy) ⭐ 916 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01 bot that turns voice messages and audio files into text, in private chats and in groups.
+* [Aeon](https://github.com/aeonfun/aeon) ⭐ 801 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-02 – [Open Source](https://github.com/aeonfun/aeon) ⭐ 801 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-02 autonomous AI agent framework, self-hosted under MIT, that reports to Telegram with interactive inline buttons and inbound command routing via webhook and long-polling.
 * [@MiddlemanBot](https://t.me/MiddlemanBot) – [Open Source](https://github.com/n1try/telegram-middleman-bot) ⚠️ Archived - Message broker bot to translate HTTP calls into Telegram messages.
 * [@demo\_aiogramshopbot](https://t.me/demo_aiogramshopbot) – [Open Source](https://github.com/ilyarolf/AiogramShopBot) ⭐ 258 | 🐛 1 | 🌐 Python | 📅 2026-08-31 Telegram shop bot built with Aiogram 3, supporting digital and physical product sales, cryptocurrency payments (BTC, ETH, LTC, SOL, BNB, USDT), referral system and web admin panel.
 * [@m00dbot](https://t.me/m00dbot) – [Open Source](https://github.com/dizballanze/m00dbot) ⭐ 230 | 🐛 2 | 🌐 Python | 📅 2021-04-01 bot for self-testing of anxiety and depression.
 * [@el\_monitorro\_bot](https://t.me/el_monitorro_bot) – is a [Open Source](https://github.com/ayrat555/el_monitorro) ⭐ 216 | 🐛 10 | 🌐 Rust | 📅 2026-07-09 high-performance feed reader as a Telegram bot. It supports RSS, Atom and JSON feeds. Written in Rust.
 * [@ExpenseBot](https://t.me/ExpenseBot) – [Open Source](https://github.com/n1try/telegram-expense-bot) ⚠️ Archived - Bot for managing your daily financial expenses.
 * [@HyperTAG\_bot](https://t.me/HyperTAG_bot) – is an [Open Source](https://github.com/Mostafa-Abbasi/HyperTAG) ⭐ 53 | 🐛 1 | 🌐 JavaScript | 📅 2024-11-23 bot that can generate tags and summaries from YouTube videos and links. When added to channels, it can append summary and tags for each new post.
-* [@TagEveryone\_TheBot](https://t.me/TagEveryone_TheBot) –  is an [Open Source](https://github.com/Matt0550/TagEveryoneTelegramBot) ⭐ 28 | 🐛 15 | 🌐 Python | 📅 2026-08-01 Telegram bot that lets users mention all group members with /everyone﻿ or @all﻿, similar to Discord mentions. Members opt in via /in﻿, but new users are now added automatically.
-* [@jev\_antispam\_bot](https://t.me/jev_antispam_bot) – [Open Source](https://github.com/backmeupplz/jev_antispam_bot) ⭐ 22 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 anti-spam bot for groups that asks TypeSafe's Jev model about each message and deletes only high-confidence spam (shilling, phishing, wallet drainers, DM funnels); admins are exempt.
+* [@TagEveryone\_TheBot](https://t.me/TagEveryone_TheBot) –  is an [Open Source](https://github.com/Matt0550/TagEveryoneTelegramBot) ⭐ 28 | 🐛 14 | 🌐 Python | 📅 2026-12-01 Telegram bot that lets users mention all group members with /everyone﻿ or @all﻿, similar to Discord mentions. Members opt in via /in﻿, but new users are now added automatically.
+* [@jev\_antispam\_bot](https://t.me/jev_antispam_bot) – [Open Source](https://github.com/backmeupplz/jev_antispam_bot) ⭐ 22 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 anti-spam bot for groups that asks TypeSafe's Jev model about each message and deletes only high-confidence spam (shilling, phishing, wallet drainers, DM funnels); admins are exempt.
 * [@airnope\_bot](https://telegram.me/airnope_bot) is an [open-source](https://github.com/cuducos/airnope) ⚠️ Archived bot to keep groups clean from cryptocurrency ”airdrop” spam
 * [@HidEgoBot](https://t.me/HidEgoBot) – [Open Source](https://github.com/411A/Telegram-Anonymous-Messaging-Bot-Creator) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2026-11-12 Create your own anonymous messaging bot with zero-knowledge privacy and verifiable transparency via `/safetycheck`.
 * [Paperless Telegram Bot](https://github.com/GeiserX/paperless-telegram-bot) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2026-12-01 – Manage Paperless-NGX documents entirely through Telegram — upload files, search by content, organize metadata, review your inbox, and download documents.
@@ -294,18 +294,18 @@ In all inline bots, you need to enter @botname, type words and wait for response
 
 #### Python
 
-* [python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) ⭐ 29,630 | 🐛 37 | 🌐 Python | 📅 2026-12-01 – We have made you a wrapper you can't refuse
+* [python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) ⭐ 29,633 | 🐛 36 | 🌐 Python | 📅 2026-12-02 – We have made you a wrapper you can't refuse
 * [telethon](https://github.com/LonamiWebs/Telethon) ⚠️ Archived – Pure Python 3 MTProto API Telegram client library, for bots too!
-* [pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) ⭐ 8,803 | 🐛 4 | 🌐 Python | 📅 2026-12-01 – A simple, but extensible Python implementation
-* [AIOGram](https://github.com/aiogram/aiogram) ⭐ 5,956 | 🐛 61 | 🌐 Python | 📅 2026-11-30 – A pretty simple and fully asynchronous framework for Telegram Bot API.
+* [pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) ⭐ 8,805 | 🐛 5 | 🌐 Python | 📅 2026-12-01 – A simple, but extensible Python implementation
+* [AIOGram](https://github.com/aiogram/aiogram) ⭐ 5,958 | 🐛 70 | 🌐 Python | 📅 2026-12-02 – A pretty simple and fully asynchronous framework for Telegram Bot API.
 * [pyrogram](https://github.com/pyrogram/pyrogram) ⚠️ Archived – Telegram MTProto API Python client library framework for users and bots.
 * [telepot](https://github.com/nickoala/telepot) ⚠️ Archived – Python framework for Telegram Bot API
 * [tgbot](https://github.com/PaulSonOfLars/tgbot) ⚠️ Archived – Modular telegram group management bot
 * [django-telegram-bot](https://github.com/jlmadurga/django-telegram-bot) ⭐ 142 | 🐛 21 | 🌐 Python | 📅 2022-12-26 – Django app to write Telegram bots. Just define commands and how to handle them.
 * [python-telegram-handler](https://github.com/sashgorokhov/python-telegram-handler) ⚠️ Archived – A python logging handler that sends logs via Telegram Bot Api.
 * [Raito](https://github.com/Aidenable/Raito) ⭐ 91 | 🐛 0 | 🌐 Python | 📅 2026-07-25 – Core tools for aiogram 3.x bots: hot-reload, lifespan, roles, pagination, dev utilities and more.
-* [ErisPulse](https://github.com/ErisPulse/ErisPulse) ⭐ 65 | 🐛 0 | 🌐 Python | 📅 2026-11-29 – Async-first Python bot framework with Telegram support, unified adapter interface, and plugin system; also supports multiple other platforms.
-* [Teledigest](https://github.com/igoropaniuk/teledigest) ⭐ 30 | 🐛 1 | 🌐 Python | 📅 2026-03-07 – A LLM-driven framework for building Telegram digest and channel-analysis bots.
+* [ErisPulse](https://github.com/ErisPulse/ErisPulse) ⭐ 65 | 🐛 0 | 🌐 Python | 📅 2026-12-02 – Async-first Python bot framework with Telegram support, unified adapter interface, and plugin system; also supports multiple other platforms.
+* [Teledigest](https://github.com/igoropaniuk/teledigest) ⭐ 30 | 🐛 0 | 🌐 Python | 📅 2026-03-07 – A LLM-driven framework for building Telegram digest and channel-analysis bots.
 * [Folds](https://github.com/tm-a-t/folds) ⭐ 24 | 🐛 0 | 🌐 Python | 📅 2026-10-12 – An elegant and scalable framework for bots.
 * [GoyGram](https://github.com/GoyGram/GoyGram) ⭐ 20 | 🐛 0 | 🌐 Python | 📅 2026-11-29 – Unified Bot API + MTProto framework with a Rust crypto/codec core.
 * [TeleGet](https://github.com/xwc9527/TeleGet) ⭐ 11 | 🐛 2 | 🌐 Python | 📅 2026-02-24 – High-speed Telegram file downloader SDK with multi-connection parallel downloading.
@@ -316,9 +316,9 @@ In all inline bots, you need to enter @botname, type words and wait for response
 
 #### Javascript/Typescript/Node
 
-* [node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) ⭐ 9,219 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 – Telegram Bot API for Node.js
-* [Telegraf](https://github.com/telegraf/telegraf) ⭐ 9,215 | 🐛 74 | 🌐 TypeScript | 📅 2026-11-27 – Telegram bot framework (JavaScript, Typescript, Node.js)
-* [grammY](https://github.com/grammyjs/grammY) ⭐ 3,816 | 🐛 24 | 🌐 TypeScript | 📅 2026-12-01 – The Telegram Bot Framework. (JavaScript, Typescript, Node.js)
+* [node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) ⭐ 9,222 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 – Telegram Bot API for Node.js
+* [Telegraf](https://github.com/telegraf/telegraf) ⭐ 9,217 | 🐛 75 | 🌐 TypeScript | 📅 2026-11-27 – Telegram bot framework (JavaScript, Typescript, Node.js)
+* [grammY](https://github.com/grammyjs/grammY) ⭐ 3,819 | 🐛 24 | 🌐 TypeScript | 📅 2026-12-02 – The Telegram Bot Framework. (JavaScript, Typescript, Node.js)
 * [@mtproto/core](https://github.com/alik0211/mtproto-core) ⚠️ Archived – Telegram API (MTProto) client library for browser and nodejs
 * [mtcute](https://github.com/mtcute/mtcute) ⭐ 598 | 🐛 24 | 🌐 TypeScript | 📅 2026-11-09 – modern typescript library for mtproto
 * [telegram.link](https://github.com/enricostara/telegram.link) ⭐ 332 | 🐛 27 | 🌐 JavaScript | 📅 2023-07-14 – Telegram API library (JavaScript, Node.js)
@@ -330,37 +330,37 @@ In all inline bots, you need to enter @botname, type words and wait for response
 
 #### .Net (C#)
 
-* [WTelegramClient](https://github.com/wiz0u/WTelegramClient/) ⭐ 1,332 | 🐛 1 | 🌐 C# | 📅 2026-11-24 – Telegram Client API (MTProto) library written 100% in C# and .NET Standard
+* [WTelegramClient](https://github.com/wiz0u/WTelegramClient/) ⭐ 1,331 | 🐛 1 | 🌐 C# | 📅 2026-11-24 – Telegram Client API (MTProto) library written 100% in C# and .NET Standard
 * [TLSharp](https://github.com/sochix/TLSharp) ⚠️ Archived – Client library implemented in C#. Waiting for contributors!
 * [telegram.bot](https://github.com/MrRoundRobin/telegram.bot) ⭐ 51 | 🐛 1 | 🌐 C# | 📅 2023-03-14 – Telegram Bot API - C# Client
 
 #### Ruby
 
-* [telegram-bot-ruby](https://github.com/atipugin/telegram-bot-ruby) ⭐ 1,427 | 🐛 0 | 🌐 HTML | 📅 2026-11-22 – Ruby wrapper for Telegram's Bot API
+* [telegram-bot-ruby](https://github.com/atipugin/telegram-bot-ruby) ⭐ 1,426 | 🐛 0 | 🌐 HTML | 📅 2026-11-22 – Ruby wrapper for Telegram's Bot API
 * [telegram\_bot](https://github.com/eljojo/telegram_bot) ⚠️ Archived – A charismatic Ruby client for Telegram's Bot API
 * [telegram-rb](https://github.com/ssut/telegram-rb) ⚠️ Archived – A Ruby wrapper that communicates with the Telegram-CLI
 
 #### PHP
 
-* [php-telegram-bot](https://github.com/php-telegram-bot/core) ⭐ 4,019 | 🐛 12 | 🌐 PHP | 📅 2026-11-24 – PHP Telegram Bot based on the official Telegram Bot API
-* [MadeLineProto](https://github.com/danog/MadelineProto) ⭐ 3,569 | 🐛 26 | 🌐 PHP | 📅 2026-11-30 – Async PHP client/server API for the telegram MTProto protocol.
+* [php-telegram-bot](https://github.com/php-telegram-bot/core) ⭐ 4,020 | 🐛 12 | 🌐 PHP | 📅 2026-12-02 – PHP Telegram Bot based on the official Telegram Bot API
+* [MadeLineProto](https://github.com/danog/MadelineProto) ⭐ 3,570 | 🐛 26 | 🌐 PHP | 📅 2026-11-30 – Async PHP client/server API for the telegram MTProto protocol.
 * [telegram-bot-sdk](https://github.com/irazasyed/telegram-bot-sdk) ⭐ 3,299 | 🐛 25 | 🌐 PHP | 📅 2026-11-22 – Telegram Bot API PHP SDK. Lets you build Telegram Bots easily! Supports Laravel out of the box
-* [TelegramBot/Api](https://github.com/TelegramBot/Api) ⭐ 1,200 | 🐛 66 | 🌐 PHP | 📅 2025-07-10 – Native PHP Wrapper for Telegram BOT API
-* [Nutgram](https://github.com/SergiX44/Nutgram) ⭐ 758 | 🐛 2 | 🌐 PHP | 📅 2026-12-01 – Fast, powerful and Laravel friendly PHP library to build from simple to the most complex Telegram bots
+* [TelegramBot/Api](https://github.com/TelegramBot/Api) ⭐ 1,201 | 🐛 66 | 🌐 PHP | 📅 2025-07-10 – Native PHP Wrapper for Telegram BOT API
+* [Nutgram](https://github.com/SergiX44/Nutgram) ⭐ 760 | 🐛 2 | 🌐 PHP | 📅 2026-12-02 – Fast, powerful and Laravel friendly PHP library to build from simple to the most complex Telegram bots
 * [Tg-bot-api](https://github.com/tg-bot-api/bot-api-base) ⭐ 222 | 🐛 3 | 🌐 PHP | 📅 2022-05-17 – Simple PHP Wrapper for Telegram BOT API, based on PSR-18 http-client
 * [Quiec/Boting](https://github.com/quiec/Boting) ⭐ 22 | 🐛 0 | 🌐 PHP | 📅 2020-08-15 – Very basic and easy PHP Wrapper for Telegram BOT API
 
 #### Go
 
-* [telegram-bot-api](https://github.com/go-telegram-bot-api/telegram-bot-api) ⭐ 6,410 | 🐛 173 | 🌐 Go | 📅 2024-08-14 – Golang bindings for the Telegram Bot API.
-* [telebot](https://github.com/tucnak/telebot) ⭐ 4,654 | 🐛 59 | 🌐 Go | 📅 2026-11-30 – Telegram bot framework written in Go
-* [gotd](https://github.com/gotd/td) ⭐ 2,397 | 🐛 10 | 🌐 Go | 📅 2026-11-30 – Telegram client, in pure Go. (MTProto API)
+* [telegram-bot-api](https://github.com/go-telegram-bot-api/telegram-bot-api) ⭐ 6,410 | 🐛 175 | 🌐 Go | 📅 2024-08-14 – Golang bindings for the Telegram Bot API.
+* [telebot](https://github.com/tucnak/telebot) ⭐ 4,655 | 🐛 59 | 🌐 Go | 📅 2026-11-30 – Telegram bot framework written in Go
+* [gotd](https://github.com/gotd/td) ⭐ 2,399 | 🐛 9 | 🌐 Go | 📅 2026-12-02 – Telegram client, in pure Go. (MTProto API)
 * [MTProto](https://github.com/xelaj/mtproto) ⭐ 1,348 | 🐛 32 | 🌐 Go | 📅 2024-03-13 – Full native implementation of Telegram Client API on pure Go.
 * [gotelebot](https://github.com/eternnoir/gotelebot) ⭐ 21 | 🐛 3 | 🌐 Go | 📅 2021-04-12 – Implementation for the Telegram Bot API.
 
 #### Java
 
-* [TelegramBots](https://github.com/rubenlagus/TelegramBots) ⭐ 5,565 | 🐛 195 | 🌐 Java | 📅 2026-11-29 – Java library to create bots using Telegram Bots API.
+* [TelegramBots](https://github.com/rubenlagus/TelegramBots) ⭐ 5,564 | 🐛 195 | 🌐 Java | 📅 2026-12-01 – Java library to create bots using Telegram Bots API.
 * [java-telegram-bot-api](https://github.com/pengrad/java-telegram-bot-api) ⭐ 1,952 | 🐛 6 | 🌐 Java | 📅 2026-11-21 – Telegram Bot API for Java.
 * [telegram-api](https://github.com/ex3ndr/telegram-api) ⭐ 142 | 🐛 47 | 🌐 Java | 📅 2017-04-18 – Telegram Api library for java.
 * [TelegramCode](https://github.com/olosegres/telegramcode) ⭐ 9 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 – Self-hosted bot to run OpenCode and Claude Code coding agents on your machine or VPS and drive them from Telegram by voice or text, one topic per project.
@@ -375,14 +375,14 @@ In all inline bots, you need to enter @botname, type words and wait for response
 
 #### Rust
 
-* [teloxide](https://github.com/teloxide/teloxide) ⭐ 4,285 | 🐛 78 | 🌐 Rust | 📅 2026-09-15 – Rust framework for Telegram Bot API bots.
+* [teloxide](https://github.com/teloxide/teloxide) ⭐ 4,287 | 🐛 78 | 🌐 Rust | 📅 2026-09-15 – Rust framework for Telegram Bot API bots.
 * [gramme.rs](https://github.com/Lonami/grammers) ⚠️ Archived – A set of Rust libraries for Telegram API, with high-level client interface and MTProto implementation.
-* [Frankenstein](https://github.com/ayrat555/frankenstein) ⭐ 380 | 🐛 14 | 🌐 Rust | 📅 2026-11-28 – Telegram bot API client for Rust.
-* [TGIN](https://github.com/chesnokpeter/tgin) ⭐ 19 | 🐛 0 | 🌐 Rust | 📅 2026-07-06 – High-performance load balancer and middleware that takes the load off your bot, handling 10k+ RPS with 0% packet loss and enabling horizontal scaling.
+* [Frankenstein](https://github.com/ayrat555/frankenstein) ⭐ 381 | 🐛 14 | 🌐 Rust | 📅 2026-11-28 – Telegram bot API client for Rust.
+* [TGIN](https://github.com/chesnokpeter/tgin) ⭐ 20 | 🐛 0 | 🌐 Rust | 📅 2026-07-06 – High-performance load balancer and middleware that takes the load off your bot, handling 10k+ RPS with 0% packet loss and enabling horizontal scaling.
 
 #### Kotlin
 
-* [tgbotapi](https://github.com/InsanusMokrassar/TelegramBotAPI) ⭐ 443 | 🐛 22 | 🌐 Kotlin | 📅 2026-11-27 – Type-safe library for work with Telegram Bot API.
+* [tgbotapi](https://github.com/InsanusMokrassar/TelegramBotAPI) ⭐ 443 | 🐛 23 | 🌐 Kotlin | 📅 2026-12-02 – Type-safe library for work with Telegram Bot API.
 * [KtGram](https://github.com/vendelieu/telegram-bot) ⭐ 249 | 🐛 7 | 🌐 Kotlin | 📅 2026-12-01 – Telegram Bot API wrapper with handy Kotlin DSL.
 * [kotlogram](https://github.com/badoualy/kotlogram) ⚠️ Archived – Easy to use and straightforward Kotlin (and Java) binding of Telegram API
 * [kotlin-telegram-bot](https://github.com/seik/kotlin-telegram-bot) ⭐ 2 | 🐛 0 | 📅 2020-04-30 – A wrapper for the Telegram Bot API written in Kotlin.
@@ -408,33 +408,33 @@ In all inline bots, you need to enter @botname, type words and wait for response
 * [telegram-send](https://github.com/rahiel/telegram-send) ⭐ 1,014 | 🐛 21 | 🌐 Python | 📅 2026-05-19 – Send messages and files over Telegram from the command-line.
 * [Maltego Telegram](https://github.com/vognik/maltego-telegram) ⭐ 603 | 🐛 2 | 🌐 Python | 📅 2026-10-19 – Rich Set of Entities & Transforms for OSINT on Telegram with Maltego
 * [TMPlayer](https://github.com/dracu-lah/TMPlayer) ⭐ 267 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-27 – Unofficial open source video player for Android TV, phones, Windows and Linux that streams the videos in your Telegram chats while they download.
-* [Telegram-Archive](https://github.com/GeiserX/Telegram-Archive) ⭐ 261 | 🐛 1 | 🌐 Python | 📅 2026-12-01 – Self-hosted backup of a Telegram account's chats and media that keeps edits and deleted messages, with a local web viewer to read and search them.
+* [Telegram-Archive](https://github.com/GeiserX/Telegram-Archive) ⭐ 262 | 🐛 1 | 🌐 Python | 📅 2026-12-01 – Self-hosted backup of a Telegram account's chats and media that keeps edits and deleted messages, with a local web viewer to read and search them.
 * [telegram-id](https://github.com/GabrielRF/telegram-id) ⭐ 209 | 🐛 0 | 📅 2022-02-24 – Guide on how to get Telegram IDs
 * [tlgr](https://github.com/tlgrcli/tlgr) ⭐ 207 | 🐛 21 | 🌐 Python | 📅 2026-11-27 – Command-line client for a personal Telegram account, built for scripts and AI agents, with JSON output, a background daemon, and webhook event push.
 * [OpenPaw](https://github.com/daxaur/openpaw) ⭐ 183 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-23 – Open-source CLI tool (`npx pawmode`) with a built-in Telegram bridge to chat with Claude from your phone. Includes 38 skills covering email, calendar, Spotify, smart home, GitHub, Slack and more.
 * [shell2telegram](https://github.com/msoap/shell2telegram) ⭐ 169 | 🐛 0 | 🌐 Go | 📅 2025-08-22 – Telegram bot constructor from command-line.
-* [Claude Telegram Supercharged](https://github.com/k1p1l0/claude-telegram-supercharged) ⭐ 146 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-16 – Drop-in upgrade for the official Claude Code Telegram plugin that adds voice transcription and replies, message history and memory, live tool progress, and a self-restarting daemon.
+* [Claude Telegram Supercharged](https://github.com/k1p1l0/claude-telegram-supercharged) ⭐ 147 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-16 – Drop-in upgrade for the official Claude Code Telegram plugin that adds voice transcription and replies, message history and memory, live tool progress, and a self-restarting daemon.
 * [telepipe](https://github.com/Linuxmaster14/telepipe) ⭐ 101 | 🐛 0 | 🌐 Shell | 📅 2026-09-06 – Lightweight Bash utility for piping command output to Telegram chats. Automatically switches between message and file modes based on content length.
 * [Teleton](https://github.com/TONresistor/teleton-agent) ⭐ 97 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-23 – Autonomous AI agent for Telegram with TON blockchain integration, 15 LLM providers, plugin SDK, and hybrid RAG memory. Self-hosted.
 * [telegram-sync-cli](https://github.com/neoromantic/telegram-sync-cli) ⭐ 91 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-27 – Command-line client that keeps a local SQLite cache of your Telegram chats and messages, with full-text search and JSON output.
-* [Untether](https://github.com/littlebearapps/untether) ⭐ 77 | 🐛 204 | 🌐 Python | 📅 2026-11-30 – Self-hosted bot bridging AI coding agents to Telegram with inline keyboards, voice transcription, real-time streaming, and file transfer.
+* [Untether](https://github.com/littlebearapps/untether) ⭐ 77 | 🐛 206 | 🌐 Python | 📅 2026-12-02 – Self-hosted bot bridging AI coding agents to Telegram with inline keyboards, voice transcription, real-time streaming, and file transfer.
 * [telegram-owl](https://github.com/beeyev/telegram-owl) ⭐ 59 | 🐛 0 | 🌐 Go | 📅 2026-09-27 – Send messages and files to Telegram chats and channels, directly from terminal. Lightweight tool written in Go.
-* [Quill](https://github.com/shinycake/quill) ⭐ 55 | 🐛 3 | 🌐 Rust | 📅 2026-12-01 – Unofficial, open-source Telegram desktop client for macOS, Windows and Linux, written in Rust with TDLib and a GPU-drawn interface (beta).
-* [trip2g](https://trip2g.com) – [Open Source](https://github.com/trip2g/trip2g) ⭐ 47 | 🐛 27 | 🌐 Go | 📅 2026-12-01 Self-hosted publisher that turns Obsidian notes into posts for Telegram channels and a website at the same time.
-* [telegram-media-downloader](https://github.com/botnick/telegram-media-downloader) ⭐ 45 | 🐛 1 | 🌐 Go | 📅 2026-12-01 – Self-hosted web dashboard (one Go binary or Docker image) that downloads and backs up media from the channels, groups and chats your own account can read.
+* [Quill](https://github.com/shinycake/quill) ⭐ 57 | 🐛 3 | 🌐 Rust | 📅 2026-12-02 – Unofficial, open-source Telegram desktop client for macOS, Windows and Linux, written in Rust with TDLib and a GPU-drawn interface (beta).
+* [telegram-media-downloader](https://github.com/botnick/telegram-media-downloader) ⭐ 47 | 🐛 2 | 🌐 Go | 📅 2026-12-01 – Self-hosted web dashboard (one Go binary or Docker image) that downloads and backs up media from the channels, groups and chats your own account can read.
+* [trip2g](https://trip2g.com) – [Open Source](https://github.com/trip2g/trip2g) ⭐ 47 | 🐛 28 | 🌐 Go | 📅 2026-12-02 Self-hosted publisher that turns Obsidian notes into posts for Telegram channels and a website at the same time.
 * [nuxt-telegram-auth](https://github.com/halitsever/nuxt-telegram-auth) ⭐ 35 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 – Nuxt module for Telegram Login with a popup button or OpenID Connect redirect, verified on the server and stored in a sealed session cookie.
 * [Telegram Media Downloader](https://github.com/rfsbraz/telegram-downloader) ⭐ 29 | 🐛 4 | 🌐 Python | 📅 2026-11-30 – Self-hosted daemon that automatically downloads media from Telegram channels, groups, and forum topics.
-* [Telebrief](https://github.com/belaytzev/Telebrief) ⭐ 26 | 🐛 16 | 🌐 Python | 📅 2026-12-01 – Self-hosted daily AI digests of your Telegram channels and groups delivered by your own bot, with OpenAI, Anthropic or local Ollama and an MCP endpoint for AI agents.
+* [Telebrief](https://github.com/belaytzev/Telebrief) ⭐ 26 | 🐛 24 | 🌐 Python | 📅 2026-12-02 – Self-hosted daily AI digests of your Telegram channels and groups delivered by your own bot, with OpenAI, Anthropic or local Ollama and an MCP endpoint for AI agents.
 * [rtg](https://github.com/bercly0b/rtg) ⭐ 23 | 🐛 2 | 🌐 Rust | 📅 2026-12-01 – Fast, vim-like Telegram TUI client written in Rust, built on TDLib.
-* [WireCat Telegram CLI](https://github.com/WireCatLabs/tg-cli) ⭐ 20 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-01 – Command-line client and MCP server for your own Telegram account and bots, with your whole history searchable offline by you or an AI agent.
-* [Telegram-Archive MCP](https://github.com/GeiserX/telegram-archive-mcp) ⭐ 16 | 🐛 0 | 🌐 Go | 📅 2026-12-01 – MCP server that lets LLMs search messages, browse chats and read archived Telegram history from a Telegram-Archive instance.
-* [FinchGram](https://www.finchgram.com) – [Open Source](https://github.com/FinchGram/FinchGram) ⭐ 15 | 🐛 1 | 🌐 Rust | 📅 2026-11-29 Unofficial open-source Telegram client for macOS, written in Rust with a Slint UI, that also exposes an MCP stdio server via `finchgram mcp`.
-* [tg-chat-dump](https://github.com/renkagod/tg-chat-dump) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-11-30 – Dumps whole Telegram chats and forums at 100,000+ messages a minute (about 4× Telegram Desktop's export) into SQLite, JSONL and one folder per topic, using parallel workers, several accounts and Telegram's takeout mode.
+* [WireCat Telegram CLI](https://github.com/WireCatLabs/tg-cli) ⭐ 20 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-02 – Command-line client and MCP server for your own Telegram account and bots, with your whole history searchable offline by you or an AI agent.
+* [Telegram-Archive MCP](https://github.com/GeiserX/telegram-archive-mcp) ⭐ 16 | 🐛 1 | 🌐 Go | 📅 2026-12-02 – MCP server that lets LLMs search messages, browse chats and read archived Telegram history from a Telegram-Archive instance.
+* [FinchGram](https://www.finchgram.com) – [Open Source](https://github.com/FinchGram/FinchGram) ⭐ 15 | 🐛 1 | 🌐 Rust | 📅 2026-12-02 Unofficial open-source Telegram client for macOS, written in Rust with a Slint UI, that also exposes an MCP stdio server via `finchgram mcp`.
+* [tg-chat-dump](https://github.com/renkagod/tg-chat-dump) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2026-11-30 – Dumps whole Telegram chats and forums at 100,000+ messages a minute (about 4× Telegram Desktop's export) into SQLite, JSONL and one folder per topic, using parallel workers, several accounts and Telegram's takeout mode.
 * [VideoDownloaderBot](https://github.com/Avazbek22/VideoDownloaderBot) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2026-09-28 – Self-hosted Telegram bot for receiving supported media as video, original files, or MP3.
 * [Guidegram](https://github.com/guidegram/guidegram) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-05 – High-capacity multi-account Telegram desktop client (100+ isolated profiles with proxies), featuring Ghost Mode, anti-delete audit shield, user presence tracking, group analytics, and a built-in MCP server for AI coding agents.
 * [Jellyfin Telegram Channel Sync](https://github.com/GeiserX/jellyfin-telegram-channel-sync) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2026-11-16 – Syncs Jellyfin user access with Telegram channel membership.
-* [Telegram Ads MCP](https://github.com/furkankoykiran/telegram-ads-mcp) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 – Open-source MCP server for the official Telegram Ads API: manage accounts, ads, budgets, stats, audiences, pixels and targeting from AI agents, with read-only defaults and confirmation gates.
-* [telegram-mcp-kit](https://github.com/tonydzi/telegram-mcp-kit) ⭐ 6 | 🐛 2 | 🌐 PowerShell | 📅 2026-11-21 – Setup kit that connects Claude Code, Codex or any MCP client to your own Telegram account via chigwell/telegram-mcp.
+* [Telegram Ads MCP](https://github.com/furkankoykiran/telegram-ads-mcp) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 – Open-source MCP server for the official Telegram Ads API: manage accounts, ads, budgets, stats, audiences, pixels and targeting from AI agents, with read-only defaults and confirmation gates.
+* [telegram-mcp-kit](https://github.com/tonydzi/telegram-mcp-kit) ⭐ 6 | 🐛 6 | 🌐 PowerShell | 📅 2026-11-21 – Setup kit that connects Claude Code, Codex or any MCP client to your own Telegram account via chigwell/telegram-mcp.
 * [BanOnExit](https://github.com/BotMaven/BanOnExit) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2024-12-11 – Automatically ban users who join and leave your Telegram groups or channels within a configurable time frame
 * [LinkDownloaderBotForGroups](https://github.com/Avazbek22/LinkDownloaderBotForGroups) ⭐ 5 | 🐛 2 | 🌐 Python | 📅 2026-11-22 – Self-hosted bot that turns supported video links into native Telegram posts for content that users are authorized to download and share.
 * [telegram-forwarder](https://github.com/awdr74100/telegram-forwarder) ⭐ 5 | 🐛 7 | 🌐 Rust | 📅 2026-11-30 – Many-to-many CLI forwarder that mirrors messages and media between chats, with per-route content filters, recovery of posts deleted at the source, and automatic FloodWait handling.
@@ -471,7 +471,7 @@ In all inline bots, you need to enter @botname, type words and wait for response
 ## Multi-platform Tools
 
 * [AppStruct](https://appstruct.ai/telegram-mini-app-builder) – Visual builder for creating web apps and publishing them as Telegram Mini Apps, with mobile and desktop targets.
-* [Automata](https://github.com/ju-li/automata-mcp) ⭐ 21 | 🐛 54 | 🌐 TypeScript | 📅 2026-12-01 – Self-hosted MCP server that lets AI agents read, search and send messages in the Telegram chats you pick.
+* [Automata](https://github.com/ju-li/automata-mcp) ⭐ 21 | 🐛 55 | 🌐 TypeScript | 📅 2026-12-01 – Self-hosted MCP server that lets AI agents read, search and send messages in the Telegram chats you pick.
 * [Cedric](https://meet-cedric.com) – AI teammate for Telegram, Slack and Discord groups (@meet\_cedric\_bot) who remembers what the team decided and does the follow-up work in connected apps.
 * [Echoly](https://echoly.2cstudio.app/telegram-scheduler) – Schedules posts to Telegram channels and other social platforms, with an approval queue and an MCP server for AI agents.
 * [Fix42 Sticker Converter](https://fix42.com/tools/sticker-converter/) – Free web tool that converts video and GIF files into Telegram WebM video stickers and Discord APNG stickers within each platform's size and length limits.
@@ -551,8 +551,8 @@ In all inline bots, you need to enter @botname, type words and wait for response
 
 * [Awesome DevOps Telegram](https://github.com/palark/awesome-devops-telegram) ⭐ 302 | 🐛 0 | 📅 2026-08-24 – A curated list of Telegram channels and groups dedicated to DevOps, SRE, and Platform Engineering in English.
 * [Awesome-grammY](https://github.com/grammyjs/awesome-grammY) ⭐ 284 | 🐛 5 | 📅 2026-10-29 – This is a curated list of projects that are using grammY.
-* [VPN Telegram Bots for Russia](https://github.com/wwewtech/vpn_telegram_2026) ⭐ 30 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-30 – Catalog of 200+ working VPN Telegram bots for Russia: alphabetically sorted, no referral links, dead links checked weekly.
-* [Awesome Telegram Bots CN](https://github.com/Armorys/awesome-telegram-bots-cn) ⭐ 1 | 🐛 2 | 📅 2026-11-14 – A curated list of Telegram bots for Chinese-speaking users, with an English edition.
+* [VPN Telegram Bots for Russia](https://github.com/wwewtech/vpn_telegram_2026) ⭐ 30 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-02 – Catalog of 200+ working VPN Telegram bots for Russia: alphabetically sorted, no referral links, dead links checked weekly.
+* [Awesome Telegram Bots CN](https://github.com/Armorys/awesome-telegram-bots-cn) ⭐ 1 | 🐛 1 | 📅 2026-12-02 – A curated list of Telegram bots for Chinese-speaking users, with an English edition.
 * [CrossMeme](https://crossmeme.app/) – Comparison of Telegram memecoin trading bots by supported chains, fees and features.
 * [DirectoryTG](https://directorytg.com/) – Explore Premium Telegram Channels, Apps, Games, Bots, and Groups
 * [Gram News](https://gramnews.org/) – Telegram and TON news with a catalogue of channels, Mini Apps, emoji and sticker packs, collectible gifts and +888 numbers.
@@ -608,4 +608,4 @@ In all inline bots, you need to enter @botname, type words and wait for response
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
